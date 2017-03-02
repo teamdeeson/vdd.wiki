@@ -14,7 +14,6 @@ Reinstall persistent storage plugin which went missing after step 3 with vagrant
 
 ```There was an error while executing `VBoxManage`, a CLI used by Vagrant
 for controlling VirtualBox. The command and stderr is shown below.
-
 Command: ["storagectl", "f69f431f-e91e-4f33-860b-86927fde51ed", "--name", "SCSI Controller", "--portcount", "2"]```
 
 Seems to be fixed with a `vagrant destroy` followed by `vagrant up`
