@@ -7,10 +7,10 @@ mount -o 'vers=3,udp' 192.168.44.1:'/Users/[User]/Applications/vdd/data' /var/ww
 
 The persistent storage plugin has gone wonky. You can repair it by executing the following commands:
 
-Upgrade to the latest version of Vagrant
-Repair Vagrant with vagrant plugin repair
-Expunge and reinstall Vagrant plugins with vagrant plugin expunge —reinstall
-Reinstall persistent storage plugin which went missing after step 3 with vagrant plugin install vagrant-persistent-storage
+1. Upgrade to the latest version of Vagrant
+2. Repair Vagrant with `vagrant plugin repair`
+3. Expunge and reinstall Vagrant plugins with `vagrant plugin expunge —reinstall`
+4. Reinstall persistent storage plugin which went missing after step 3 with `vagrant plugin install vagrant-persistent-storage`
 
 ```There was an error while executing `VBoxManage`, a CLI used by Vagrant
 for controlling VirtualBox. The command and stderr is shown below.
